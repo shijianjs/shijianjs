@@ -11,38 +11,112 @@
 [![DuckDB](https://img.shields.io/badge/DuckDB-FFF100?logo=duckdb&logoColor=black)](https://github.com/shijianjs?tab=repositories&q=duckfn)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://github.com/shijianjs?tab=repositories&q=siyuan)
 
+<sub>鼠标悬浮卡片上的 info 图标可看一句话简介。</sub>
+
 </div>
 
 ## DuckDB 扩展
 
-| 项目 | 简介 | 链接 |
-| --- | --- | --- |
-| **[duckfn](https://github.com/shijianjs/duckfn)** | 用纯 Rust 写 DuckDB 扩展，不用 C++。 | [文档](https://shijianjs.github.io/duckfn/) · [crates.io](https://crates.io/crates/duckfn) |
-| **[duckfn-kuva](https://github.com/shijianjs/duckfn-kuva)** | 一条 SQL 出一张 SVG 统计图，统计语义类似 seaborn / ggplot2，不需要 Python 或 R 环境。 | [文档](https://shijianjs.github.io/duckfn-kuva/) |
-| **[duckfn-palette](https://github.com/shijianjs/duckfn-palette)** | 160 个颜色函数：44 个色彩空间、CSS Color Level 4、d3 调色板。 | [文档](https://shijianjs.github.io/duckfn-palette/) |
-| **[duckfn-statrs](https://github.com/shijianjs/duckfn-statrs)** | 把 statrs 搬进 SQL：描述统计、分布、抽样、假设检验、特殊函数。 | [文档](https://shijianjs.github.io/duckfn-statrs/) |
-| **[duckfn-quantstats](https://github.com/shijianjs/duckfn-quantstats)** | quantstats-rs 的 SQL 版，用来算量化回测指标。 | [文档](https://shijianjs.github.io/duckfn-quantstats/) |
-| **[duckfn-open](https://github.com/shijianjs/duckfn-open)** | 在 SQL 里打开路径、URL 或查询结果，另有文件名清洗函数。 | [文档](https://shijianjs.github.io/duckfn-open/) |
+<table>
+  <tr>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/duckfn/main/docs/static/img/duckfn-logo.svg" width="36" height="36" align="left" alt="duckfn logo">
+      <div align="right"><a href="https://github.com/shijianjs/duckfn"><b>duckfn</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="用纯 Rust 写 DuckDB 扩展，不用 C++。" alt="about duckfn"> <a href="https://github.com/shijianjs/duckfn/stargazers"><img src="https://img.shields.io/github/stars/shijianjs/duckfn?style=flat" alt="stars"></a> <a href="https://github.com/shijianjs/duckfn"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a> <a href="https://shijianjs.github.io/duckfn/"><img src="https://img.shields.io/badge/%E6%96%87%E6%A1%A3-2ea44f" alt="docs"></a> <a href="https://crates.io/crates/duckfn"><img src="https://img.shields.io/badge/crates.io-e6522c?logo=rust&logoColor=white" alt="crates.io"></a></div>
+    </td>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/duckfn-kuva/main/docs/static/img/logo.svg" width="36" height="36" align="left" alt="duckfn-kuva logo">
+      <div align="right"><a href="https://github.com/shijianjs/duckfn-kuva"><b>duckfn-kuva</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="一条 SQL 出一张 SVG 统计图，统计语义类似 seaborn / ggplot2，不需要 Python 或 R 环境。" alt="about duckfn-kuva"> <a href="https://github.com/shijianjs/duckfn-kuva"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a> <a href="https://shijianjs.github.io/duckfn-kuva/"><img src="https://img.shields.io/badge/%E6%96%87%E6%A1%A3-2ea44f" alt="docs"></a></div>
+    </td>
+  </tr>
+  <tr>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/duckfn-palette/main/docs/static/img/logo.svg" width="36" height="36" align="left" alt="duckfn-palette logo">
+      <div align="right"><a href="https://github.com/shijianjs/duckfn-palette"><b>duckfn-palette</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="160 个颜色函数：44 个色彩空间、CSS Color Level 4、d3 调色板。" alt="about duckfn-palette"> <a href="https://github.com/shijianjs/duckfn-palette"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a> <a href="https://shijianjs.github.io/duckfn-palette/"><img src="https://img.shields.io/badge/%E6%96%87%E6%A1%A3-2ea44f" alt="docs"></a></div>
+    </td>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/duckfn-statrs/main/docs/static/img/logo.svg" width="36" height="36" align="left" alt="duckfn-statrs logo">
+      <div align="right"><a href="https://github.com/shijianjs/duckfn-statrs"><b>duckfn-statrs</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="把 statrs 搬进 SQL：描述统计、分布、抽样、假设检验、特殊函数。" alt="about duckfn-statrs"> <a href="https://github.com/shijianjs/duckfn-statrs/stargazers"><img src="https://img.shields.io/github/stars/shijianjs/duckfn-statrs?style=flat" alt="stars"></a> <a href="https://github.com/shijianjs/duckfn-statrs"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a> <a href="https://shijianjs.github.io/duckfn-statrs/"><img src="https://img.shields.io/badge/%E6%96%87%E6%A1%A3-2ea44f" alt="docs"></a></div>
+    </td>
+  </tr>
+  <tr>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/duckfn-quantstats/main/docs/static/img/logo.svg" width="36" height="36" align="left" alt="duckfn-quantstats logo">
+      <div align="right"><a href="https://github.com/shijianjs/duckfn-quantstats"><b>duckfn-quantstats</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="quantstats-rs 的 SQL 版，用来算量化回测指标。" alt="about duckfn-quantstats"> <a href="https://github.com/shijianjs/duckfn-quantstats/stargazers"><img src="https://img.shields.io/github/stars/shijianjs/duckfn-quantstats?style=flat" alt="stars"></a> <a href="https://github.com/shijianjs/duckfn-quantstats"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a> <a href="https://shijianjs.github.io/duckfn-quantstats/"><img src="https://img.shields.io/badge/%E6%96%87%E6%A1%A3-2ea44f" alt="docs"></a></div>
+    </td>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/duckfn-open/main/docs/static/img/logo.svg" width="36" height="36" align="left" alt="duckfn-open logo">
+      <div align="right"><a href="https://github.com/shijianjs/duckfn-open"><b>duckfn-open</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="在 SQL 里打开路径、URL 或查询结果，另有文件名清洗函数。" alt="about duckfn-open"> <a href="https://github.com/shijianjs/duckfn-open/stargazers"><img src="https://img.shields.io/github/stars/shijianjs/duckfn-open?style=flat" alt="stars"></a> <a href="https://github.com/shijianjs/duckfn-open"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a> <a href="https://shijianjs.github.io/duckfn-open/"><img src="https://img.shields.io/badge/%E6%96%87%E6%A1%A3-2ea44f" alt="docs"></a></div>
+    </td>
+  </tr>
+</table>
 
-## Kotlin/JS wrappers
+## Kotlin/JS 包装
 
-| 项目 | 简介 | 链接 |
-| --- | --- | --- |
-| **[ktjs-vaadin](https://github.com/shijianjs/ktjs-vaadin)** | Vaadin 免费 Web Components 的 Kotlin 封装：65 个 npm 包、92 个自定义元素。 | [演示](https://shijianjs.github.io/ktjs-vaadin/) |
-| **[ktjs-echarts](https://github.com/shijianjs/ktjs-echarts)** | echarts 生态的 Kotlin/JS wrapper，另有 ECharts option 的 multiplatform 数据模型。 | [演示](https://shijianjs.github.io/ktjs-echarts/) · [API](https://shijianjs.github.io/ktjs-echarts/api/) |
-| **[ktjs-iconify](https://github.com/shijianjs/ktjs-iconify)** | Iconify 生态（types / utils / tools / iconify-icon）的 Kotlin/JS wrapper。 | — |
+<table>
+  <tr>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/ktjs-vaadin/main/docs/src/jsMain/resources/static/img/ktjs-vaadin-logo.svg" width="36" height="36" align="left" alt="ktjs-vaadin logo">
+      <div align="right"><a href="https://github.com/shijianjs/ktjs-vaadin"><b>ktjs-vaadin</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="Vaadin 免费 Web Components 的 Kotlin 封装：65 个 npm 包、92 个自定义元素。" alt="about ktjs-vaadin"> <a href="https://github.com/shijianjs/ktjs-vaadin"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a> <a href="https://shijianjs.github.io/ktjs-vaadin/"><img src="https://img.shields.io/badge/%E6%BC%94%E7%A4%BA-8957e5" alt="demo"></a></div>
+    </td>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/ktjs-echarts/main/docs/src/jsMain/resources/static/img/ktjs-echarts-logo.svg" width="36" height="36" align="left" alt="ktjs-echarts logo">
+      <div align="right"><a href="https://github.com/shijianjs/ktjs-echarts"><b>ktjs-echarts</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="echarts 生态的 Kotlin/JS wrapper，另有 ECharts option 的 multiplatform 数据模型。" alt="about ktjs-echarts"> <a href="https://github.com/shijianjs/ktjs-echarts"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a> <a href="https://shijianjs.github.io/ktjs-echarts/"><img src="https://img.shields.io/badge/%E6%BC%94%E7%A4%BA-8957e5" alt="demo"></a> <a href="https://shijianjs.github.io/ktjs-echarts/api/"><img src="https://img.shields.io/badge/API-0969da" alt="API"></a></div>
+    </td>
+  </tr>
+  <tr>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/ktjs-iconify/master/docs/src/jsMain/resources/static/img/ktjs-iconify-logo.svg" width="36" height="36" align="left" alt="ktjs-iconify logo">
+      <div align="right"><a href="https://github.com/shijianjs/ktjs-iconify"><b>ktjs-iconify</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="Iconify 生态（types / utils / tools / iconify-icon）的 Kotlin/JS wrapper。" alt="about ktjs-iconify"> <a href="https://github.com/shijianjs/ktjs-iconify"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a></div>
+    </td>
+  </tr>
+</table>
 
 ## 思源笔记插件
 
-| 项目 | 简介 | 链接 |
-| --- | --- | --- |
-| **[siyuan-plugin-markmap-view](https://github.com/shijianjs/siyuan-plugin-markmap-view)** | 把当前笔记用思维导图展示。 | [![stars](https://img.shields.io/github/stars/shijianjs/siyuan-plugin-markmap-view?style=flat)](https://github.com/shijianjs/siyuan-plugin-markmap-view/stargazers) |
-| **[siyuan-plugin-iconify-emoji](https://github.com/shijianjs/siyuan-plugin-iconify-emoji)** | 在思源 emoji 面板里用 Iconify 的 20 万+ 图标。 | [![stars](https://img.shields.io/github/stars/shijianjs/siyuan-plugin-iconify-emoji?style=flat)](https://github.com/shijianjs/siyuan-plugin-iconify-emoji/stargazers) |
+<table>
+  <tr>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/siyuan-plugin-markmap-view/main/icon.png" width="36" height="36" align="left" alt="siyuan-plugin-markmap-view logo">
+      <div align="right"><a href="https://github.com/shijianjs/siyuan-plugin-markmap-view"><b>siyuan-plugin-markmap-view</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="把当前笔记用思维导图展示。" alt="about siyuan-plugin-markmap-view"> <a href="https://github.com/shijianjs/siyuan-plugin-markmap-view/stargazers"><img src="https://img.shields.io/github/stars/shijianjs/siyuan-plugin-markmap-view?style=flat" alt="stars"></a> <a href="https://github.com/shijianjs/siyuan-plugin-markmap-view"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a></div>
+    </td>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/siyuan-plugin-iconify-emoji/main/icon.png" width="36" height="36" align="left" alt="siyuan-plugin-iconify-emoji logo">
+      <div align="right"><a href="https://github.com/shijianjs/siyuan-plugin-iconify-emoji"><b>siyuan-plugin-iconify-emoji</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="在思源 emoji 面板里用 Iconify 的 20 万+ 图标。" alt="about siyuan-plugin-iconify-emoji"> <a href="https://github.com/shijianjs/siyuan-plugin-iconify-emoji/stargazers"><img src="https://img.shields.io/github/stars/shijianjs/siyuan-plugin-iconify-emoji?style=flat" alt="stars"></a> <a href="https://github.com/shijianjs/siyuan-plugin-iconify-emoji"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a></div>
+    </td>
+  </tr>
+</table>
 
 ## 自用工具
 
-| 项目 | 简介 | 链接 |
-| --- | --- | --- |
-| **[maven-central-publishing](https://github.com/shijianjs/maven-central-publishing)** | 自用的发布中枢：几个项目的归档登记到一处，去重后合并成一次 Maven Central 部署，不负责编译。 | — |
-| **[dev-agent-skills](https://github.com/shijianjs/dev-agent-skills)** | 自用的 Agent Skills 集合，`npx skills add shijianjs/dev-agent-skills` 安装。 | — |
-| **[userscripts](https://github.com/shijianjs/userscripts)** | 自用的油猴脚本和 Stylus 样式，带 Playwright 验证用例。 | — |
+<table>
+  <tr>
+    <td width="380" valign="top">
+      <img src="https://api.iconify.design/mdi/github.svg?color=%238b949e&height=36" width="36" height="36" align="left" alt="GitHub logo">
+      <div align="right"><a href="https://github.com/shijianjs/maven-central-publishing"><b>maven-central-publishing</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="自用的发布中枢：几个项目的归档登记到一处，去重后合并成一次 Maven Central 部署，不负责编译。" alt="about maven-central-publishing"> <a href="https://github.com/shijianjs/maven-central-publishing"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a></div>
+    </td>
+    <td width="380" valign="top">
+      <img src="https://api.iconify.design/mdi/github.svg?color=%238b949e&height=36" width="36" height="36" align="left" alt="GitHub logo">
+      <div align="right"><a href="https://github.com/shijianjs/dev-agent-skills"><b>dev-agent-skills</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="自用的 Agent Skills 集合，npx skills add shijianjs/dev-agent-skills 安装。" alt="about dev-agent-skills"> <a href="https://github.com/shijianjs/dev-agent-skills"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a></div>
+    </td>
+  </tr>
+  <tr>
+    <td width="380" valign="top">
+      <img src="https://api.iconify.design/mdi/github.svg?color=%238b949e&height=36" width="36" height="36" align="left" alt="GitHub logo">
+      <div align="right"><a href="https://github.com/shijianjs/userscripts"><b>userscripts</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="自用的油猴脚本和 Stylus 样式，带 Playwright 验证用例。" alt="about userscripts"> <a href="https://github.com/shijianjs/userscripts"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a></div>
+    </td>
+  </tr>
+</table>

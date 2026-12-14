@@ -11,38 +11,112 @@ Rust extensions for DuckDB, Kotlin/JS wrappers for npm packages, a few SiYuan pl
 [![DuckDB](https://img.shields.io/badge/DuckDB-FFF100?logo=duckdb&logoColor=black)](https://github.com/shijianjs?tab=repositories&q=duckfn)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://github.com/shijianjs?tab=repositories&q=siyuan)
 
+<sub>Hover the info icon on a card for the one-line summary.</sub>
+
 </div>
 
 ## DuckDB extensions
 
-| Project | Description | Links |
-| --- | --- | --- |
-| **[duckfn](https://github.com/shijianjs/duckfn)** | Write DuckDB loadable extensions in plain Rust, no C++ build. | [Docs](https://shijianjs.github.io/duckfn/) · [crates.io](https://crates.io/crates/duckfn) |
-| **[duckfn-kuva](https://github.com/shijianjs/duckfn-kuva)** | Draw statistical charts as SVG from SQL. The semantics are similar to seaborn / ggplot2, with no Python or R runtime. | [Docs](https://shijianjs.github.io/duckfn-kuva/) |
-| **[duckfn-palette](https://github.com/shijianjs/duckfn-palette)** | 160 color functions: 44 color spaces, CSS Color Level 4 strings, d3 palettes. | [Docs](https://shijianjs.github.io/duckfn-palette/) |
-| **[duckfn-statrs](https://github.com/shijianjs/duckfn-statrs)** | statrs in SQL: descriptive statistics, distributions, sampling, hypothesis tests, special functions. | [Docs](https://shijianjs.github.io/duckfn-statrs/) |
-| **[duckfn-quantstats](https://github.com/shijianjs/duckfn-quantstats)** | quantstats-rs as SQL functions for backtest metrics. | [Docs](https://shijianjs.github.io/duckfn-quantstats/) |
-| **[duckfn-open](https://github.com/shijianjs/duckfn-open)** | Open a path, a URL, or query output from SQL; also sanitizes filenames. | [Docs](https://shijianjs.github.io/duckfn-open/) |
+<table>
+  <tr>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/duckfn/main/docs/static/img/duckfn-logo.svg" width="36" height="36" align="left" alt="duckfn logo">
+      <div align="right"><a href="https://github.com/shijianjs/duckfn"><b>duckfn</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="Write DuckDB loadable extensions in plain Rust, no C++ build." alt="about duckfn"> <a href="https://github.com/shijianjs/duckfn/stargazers"><img src="https://img.shields.io/github/stars/shijianjs/duckfn?style=flat" alt="stars"></a> <a href="https://github.com/shijianjs/duckfn"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a> <a href="https://shijianjs.github.io/duckfn/"><img src="https://img.shields.io/badge/docs-2ea44f" alt="docs"></a> <a href="https://crates.io/crates/duckfn"><img src="https://img.shields.io/badge/crates.io-e6522c?logo=rust&logoColor=white" alt="crates.io"></a></div>
+    </td>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/duckfn-kuva/main/docs/static/img/logo.svg" width="36" height="36" align="left" alt="duckfn-kuva logo">
+      <div align="right"><a href="https://github.com/shijianjs/duckfn-kuva"><b>duckfn-kuva</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="Draw statistical charts as SVG from SQL; seaborn / ggplot2 semantics, no Python or R runtime." alt="about duckfn-kuva"> <a href="https://github.com/shijianjs/duckfn-kuva"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a> <a href="https://shijianjs.github.io/duckfn-kuva/"><img src="https://img.shields.io/badge/docs-2ea44f" alt="docs"></a></div>
+    </td>
+  </tr>
+  <tr>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/duckfn-palette/main/docs/static/img/logo.svg" width="36" height="36" align="left" alt="duckfn-palette logo">
+      <div align="right"><a href="https://github.com/shijianjs/duckfn-palette"><b>duckfn-palette</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="160 color functions: 44 color spaces, CSS Color Level 4 strings, d3 palettes." alt="about duckfn-palette"> <a href="https://github.com/shijianjs/duckfn-palette"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a> <a href="https://shijianjs.github.io/duckfn-palette/"><img src="https://img.shields.io/badge/docs-2ea44f" alt="docs"></a></div>
+    </td>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/duckfn-statrs/main/docs/static/img/logo.svg" width="36" height="36" align="left" alt="duckfn-statrs logo">
+      <div align="right"><a href="https://github.com/shijianjs/duckfn-statrs"><b>duckfn-statrs</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="statrs in SQL: descriptive statistics, distributions, sampling, hypothesis tests, special functions." alt="about duckfn-statrs"> <a href="https://github.com/shijianjs/duckfn-statrs/stargazers"><img src="https://img.shields.io/github/stars/shijianjs/duckfn-statrs?style=flat" alt="stars"></a> <a href="https://github.com/shijianjs/duckfn-statrs"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a> <a href="https://shijianjs.github.io/duckfn-statrs/"><img src="https://img.shields.io/badge/docs-2ea44f" alt="docs"></a></div>
+    </td>
+  </tr>
+  <tr>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/duckfn-quantstats/main/docs/static/img/logo.svg" width="36" height="36" align="left" alt="duckfn-quantstats logo">
+      <div align="right"><a href="https://github.com/shijianjs/duckfn-quantstats"><b>duckfn-quantstats</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="quantstats-rs as SQL functions for backtest metrics." alt="about duckfn-quantstats"> <a href="https://github.com/shijianjs/duckfn-quantstats/stargazers"><img src="https://img.shields.io/github/stars/shijianjs/duckfn-quantstats?style=flat" alt="stars"></a> <a href="https://github.com/shijianjs/duckfn-quantstats"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a> <a href="https://shijianjs.github.io/duckfn-quantstats/"><img src="https://img.shields.io/badge/docs-2ea44f" alt="docs"></a></div>
+    </td>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/duckfn-open/main/docs/static/img/logo.svg" width="36" height="36" align="left" alt="duckfn-open logo">
+      <div align="right"><a href="https://github.com/shijianjs/duckfn-open"><b>duckfn-open</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="Open a path, a URL, or query output from SQL; also sanitizes filenames." alt="about duckfn-open"> <a href="https://github.com/shijianjs/duckfn-open/stargazers"><img src="https://img.shields.io/github/stars/shijianjs/duckfn-open?style=flat" alt="stars"></a> <a href="https://github.com/shijianjs/duckfn-open"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a> <a href="https://shijianjs.github.io/duckfn-open/"><img src="https://img.shields.io/badge/docs-2ea44f" alt="docs"></a></div>
+    </td>
+  </tr>
+</table>
 
 ## Kotlin/JS wrappers
 
-| Project | Description | Links |
-| --- | --- | --- |
-| **[ktjs-vaadin](https://github.com/shijianjs/ktjs-vaadin)** | Kotlin wrappers for the free Vaadin Web Components: 65 npm packages, 92 custom elements. | [Demo](https://shijianjs.github.io/ktjs-vaadin/) |
-| **[ktjs-echarts](https://github.com/shijianjs/ktjs-echarts)** | Kotlin/JS wrappers for the echarts ecosystem, plus a Kotlin Multiplatform model of the ECharts option schema. | [Demo](https://shijianjs.github.io/ktjs-echarts/) · [API](https://shijianjs.github.io/ktjs-echarts/api/) |
-| **[ktjs-iconify](https://github.com/shijianjs/ktjs-iconify)** | Kotlin/JS wrappers for @iconify/types, @iconify/utils, @iconify/tools and iconify-icon. | — |
+<table>
+  <tr>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/ktjs-vaadin/main/docs/src/jsMain/resources/static/img/ktjs-vaadin-logo.svg" width="36" height="36" align="left" alt="ktjs-vaadin logo">
+      <div align="right"><a href="https://github.com/shijianjs/ktjs-vaadin"><b>ktjs-vaadin</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="Kotlin wrappers for the free Vaadin Web Components: 65 npm packages, 92 custom elements." alt="about ktjs-vaadin"> <a href="https://github.com/shijianjs/ktjs-vaadin"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a> <a href="https://shijianjs.github.io/ktjs-vaadin/"><img src="https://img.shields.io/badge/demo-8957e5" alt="demo"></a></div>
+    </td>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/ktjs-echarts/main/docs/src/jsMain/resources/static/img/ktjs-echarts-logo.svg" width="36" height="36" align="left" alt="ktjs-echarts logo">
+      <div align="right"><a href="https://github.com/shijianjs/ktjs-echarts"><b>ktjs-echarts</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="Kotlin/JS wrappers for the echarts ecosystem, plus a Kotlin Multiplatform model of the ECharts option schema." alt="about ktjs-echarts"> <a href="https://github.com/shijianjs/ktjs-echarts"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a> <a href="https://shijianjs.github.io/ktjs-echarts/"><img src="https://img.shields.io/badge/demo-8957e5" alt="demo"></a> <a href="https://shijianjs.github.io/ktjs-echarts/api/"><img src="https://img.shields.io/badge/API-0969da" alt="API"></a></div>
+    </td>
+  </tr>
+  <tr>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/ktjs-iconify/master/docs/src/jsMain/resources/static/img/ktjs-iconify-logo.svg" width="36" height="36" align="left" alt="ktjs-iconify logo">
+      <div align="right"><a href="https://github.com/shijianjs/ktjs-iconify"><b>ktjs-iconify</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="Kotlin/JS wrappers for @iconify/types, @iconify/utils, @iconify/tools and iconify-icon." alt="about ktjs-iconify"> <a href="https://github.com/shijianjs/ktjs-iconify"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a></div>
+    </td>
+  </tr>
+</table>
 
 ## SiYuan plugins
 
-| Project | Description | Links |
-| --- | --- | --- |
-| **[siyuan-plugin-markmap-view](https://github.com/shijianjs/siyuan-plugin-markmap-view)** | Show the current note as a markmap mind map. | [![stars](https://img.shields.io/github/stars/shijianjs/siyuan-plugin-markmap-view?style=flat)](https://github.com/shijianjs/siyuan-plugin-markmap-view/stargazers) |
-| **[siyuan-plugin-iconify-emoji](https://github.com/shijianjs/siyuan-plugin-iconify-emoji)** | Use Iconify's 200k+ open-source icons in SiYuan's emoji picker. | [![stars](https://img.shields.io/github/stars/shijianjs/siyuan-plugin-iconify-emoji?style=flat)](https://github.com/shijianjs/siyuan-plugin-iconify-emoji/stargazers) |
+<table>
+  <tr>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/siyuan-plugin-markmap-view/main/icon.png" width="36" height="36" align="left" alt="siyuan-plugin-markmap-view logo">
+      <div align="right"><a href="https://github.com/shijianjs/siyuan-plugin-markmap-view"><b>siyuan-plugin-markmap-view</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="Show the current note as a markmap mind map." alt="about siyuan-plugin-markmap-view"> <a href="https://github.com/shijianjs/siyuan-plugin-markmap-view/stargazers"><img src="https://img.shields.io/github/stars/shijianjs/siyuan-plugin-markmap-view?style=flat" alt="stars"></a> <a href="https://github.com/shijianjs/siyuan-plugin-markmap-view"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a></div>
+    </td>
+    <td width="380" valign="top">
+      <img src="https://raw.githubusercontent.com/shijianjs/siyuan-plugin-iconify-emoji/main/icon.png" width="36" height="36" align="left" alt="siyuan-plugin-iconify-emoji logo">
+      <div align="right"><a href="https://github.com/shijianjs/siyuan-plugin-iconify-emoji"><b>siyuan-plugin-iconify-emoji</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="Use Iconify's 200k+ open-source icons in SiYuan's emoji picker." alt="about siyuan-plugin-iconify-emoji"> <a href="https://github.com/shijianjs/siyuan-plugin-iconify-emoji/stargazers"><img src="https://img.shields.io/github/stars/shijianjs/siyuan-plugin-iconify-emoji?style=flat" alt="stars"></a> <a href="https://github.com/shijianjs/siyuan-plugin-iconify-emoji"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a></div>
+    </td>
+  </tr>
+</table>
 
 ## Tools I use myself
 
-| Project | Description | Links |
-| --- | --- | --- |
-| **[maven-central-publishing](https://github.com/shijianjs/maven-central-publishing)** | My release hub: projects register their archives, it drops duplicates and uploads one Maven Central bundle. It builds nothing. | — |
-| **[dev-agent-skills](https://github.com/shijianjs/dev-agent-skills)** | My Agent Skills collection; install with `npx skills add shijianjs/dev-agent-skills`. | — |
-| **[userscripts](https://github.com/shijianjs/userscripts)** | Tampermonkey scripts and Stylus styles I use, with Playwright checks. | — |
+<table>
+  <tr>
+    <td width="380" valign="top">
+      <img src="https://api.iconify.design/mdi/github.svg?color=%238b949e&height=36" width="36" height="36" align="left" alt="GitHub logo">
+      <div align="right"><a href="https://github.com/shijianjs/maven-central-publishing"><b>maven-central-publishing</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="My release hub: projects register their archives, it drops duplicates and uploads one Maven Central bundle. It builds nothing." alt="about maven-central-publishing"> <a href="https://github.com/shijianjs/maven-central-publishing"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a></div>
+    </td>
+    <td width="380" valign="top">
+      <img src="https://api.iconify.design/mdi/github.svg?color=%238b949e&height=36" width="36" height="36" align="left" alt="GitHub logo">
+      <div align="right"><a href="https://github.com/shijianjs/dev-agent-skills"><b>dev-agent-skills</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="My Agent Skills collection; install with npx skills add shijianjs/dev-agent-skills." alt="about dev-agent-skills"> <a href="https://github.com/shijianjs/dev-agent-skills"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a></div>
+    </td>
+  </tr>
+  <tr>
+    <td width="380" valign="top">
+      <img src="https://api.iconify.design/mdi/github.svg?color=%238b949e&height=36" width="36" height="36" align="left" alt="GitHub logo">
+      <div align="right"><a href="https://github.com/shijianjs/userscripts"><b>userscripts</b></a></div>
+      <div align="right"><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="Tampermonkey scripts and Stylus styles I use, with Playwright checks." alt="about userscripts"> <a href="https://github.com/shijianjs/userscripts"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a></div>
+    </td>
+  </tr>
+</table>
