@@ -136,7 +136,7 @@
 <table align="left">
 <tr>
 <td width="380" valign="top">
-<img src="https://api.iconify.design/mdi/github.svg?color=%238b949e&height=36" width="32" height="32" align="left" alt="GitHub logo">
+<img src="https://api.iconify.design/mdi/github.svg?color=%238b949e&height=32" width="32" height="32" align="left" alt="GitHub logo">
 <div><a href="https://github.com/shijianjs/maven-central-publishing"><b>maven-central-publishing</b></a></div>
 <div><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="自用的发布中枢：几个项目的归档登记到一处，去重后合并成一次 Maven Central 部署，不负责编译。" alt="about maven-central-publishing"> <a href="https://github.com/shijianjs/maven-central-publishing"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a></div>
 </td>
@@ -146,7 +146,7 @@
 <table align="left">
 <tr>
 <td width="380" valign="top">
-<img src="https://api.iconify.design/mdi/github.svg?color=%238b949e&height=36" width="32" height="32" align="left" alt="GitHub logo">
+<img src="https://api.iconify.design/mdi/github.svg?color=%238b949e&height=32" width="32" height="32" align="left" alt="GitHub logo">
 <div><a href="https://github.com/shijianjs/dev-agent-skills"><b>dev-agent-skills</b></a></div>
 <div><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="自用的 Agent Skills 集合，npx skills add shijianjs/dev-agent-skills 安装。" alt="about dev-agent-skills"> <a href="https://github.com/shijianjs/dev-agent-skills"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a></div>
 </td>
@@ -155,7 +155,7 @@
 <table align="left">
 <tr>
 <td width="380" valign="top">
-<img src="https://api.iconify.design/mdi/github.svg?color=%238b949e&height=36" width="32" height="32" align="left" alt="GitHub logo">
+<img src="https://api.iconify.design/mdi/github.svg?color=%238b949e&height=32" width="32" height="32" align="left" alt="GitHub logo">
 <div><a href="https://github.com/shijianjs/userscripts"><b>userscripts</b></a></div>
 <div><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="自用的油猴脚本和 Stylus 样式，带 Playwright 验证用例。" alt="about userscripts"> <a href="https://github.com/shijianjs/userscripts"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a></div>
 </td>

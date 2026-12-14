@@ -136,7 +136,7 @@ Rust extensions for DuckDB, Kotlin/JS wrappers for npm packages, a few SiYuan pl
 <table align="left">
 <tr>
 <td width="380" valign="top">
-<img src="https://api.iconify.design/mdi/github.svg?color=%238b949e&height=36" width="32" height="32" align="left" alt="GitHub logo">
+<img src="https://api.iconify.design/mdi/github.svg?color=%238b949e&height=32" width="32" height="32" align="left" alt="GitHub logo">
 <div><a href="https://github.com/shijianjs/maven-central-publishing"><b>maven-central-publishing</b></a></div>
 <div><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="My release hub: projects register their archives, it drops duplicates and uploads one Maven Central bundle. It builds nothing." alt="about maven-central-publishing"> <a href="https://github.com/shijianjs/maven-central-publishing"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a></div>
 </td>
@@ -146,7 +146,7 @@ Rust extensions for DuckDB, Kotlin/JS wrappers for npm packages, a few SiYuan pl
 <table align="left">
 <tr>
 <td width="380" valign="top">
-<img src="https://api.iconify.design/mdi/github.svg?color=%238b949e&height=36" width="32" height="32" align="left" alt="GitHub logo">
+<img src="https://api.iconify.design/mdi/github.svg?color=%238b949e&height=32" width="32" height="32" align="left" alt="GitHub logo">
 <div><a href="https://github.com/shijianjs/dev-agent-skills"><b>dev-agent-skills</b></a></div>
 <div><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="My Agent Skills collection; install with npx skills add shijianjs/dev-agent-skills." alt="about dev-agent-skills"> <a href="https://github.com/shijianjs/dev-agent-skills"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a></div>
 </td>
@@ -155,7 +155,7 @@ Rust extensions for DuckDB, Kotlin/JS wrappers for npm packages, a few SiYuan pl
 <table align="left">
 <tr>
 <td width="380" valign="top">
-<img src="https://api.iconify.design/mdi/github.svg?color=%238b949e&height=36" width="32" height="32" align="left" alt="GitHub logo">
+<img src="https://api.iconify.design/mdi/github.svg?color=%238b949e&height=32" width="32" height="32" align="left" alt="GitHub logo">
 <div><a href="https://github.com/shijianjs/userscripts"><b>userscripts</b></a></div>
 <div><img src="https://api.iconify.design/mdi/information-outline.svg?color=%238b949e&height=16" height="16" title="Tampermonkey scripts and Stylus styles I use, with Playwright checks." alt="about userscripts"> <a href="https://github.com/shijianjs/userscripts"><img src="https://img.shields.io/badge/repo-181717?logo=github&logoColor=white" alt="repo"></a></div>
 </td>
