@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="406" height="106" viewBox="0 0 406 106" role="img" aria-label="duckfn-quantstats">
-  <rect x="0.5" y="0.5" width="389" height="89" rx="10" fill="#161b22" stroke="#30363d"/>
-  <rect x="20" y="23" width="44" height="44" rx="12" fill="#eef2f6"/>
-  <svg x="25" y="28" width="34" height="34" viewBox="40.45 40.2 806.41 806.41" preserveAspectRatio="xMidYMid meet"><g>
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="80" viewBox="0 0 270 80" role="img" aria-label="duckfn-quantstats">
+  <rect x="0.5" y="0.5" width="259" height="69" rx="10" fill="#161b22" stroke="#30363d"/>
+  <rect x="16" y="17" width="36" height="36" rx="12" fill="#eef2f6"/>
+  <svg x="20" y="21" width="28" height="28" viewBox="40.45 40.2 806.41 806.41" preserveAspectRatio="xMidYMid meet"><g>
     <path d="M 401.8418,80.92188 C 378.13781,80.09055 352.81929,82.9716 325,90 c -62,19 -107,60 -133,115 -12,25 -18,48 -38,64 v 45 c 11,17 28,35 45,53 10,9 21,20 31,30 4,4 -1,8 -5,12 -48,45 -84,96 -82,164 0,55 19,106 59,148 57,60 139,85 238,85 114,1 219,-34 291,-117 53,-61 86,-143 86,-232 0,-38 -8,-83 -34,-97 -10,-6 -20,-4 -30,3 -30,20 -54,30 -89,26 -30,-4 -62,-12 -91,-16 18,-29 29,-64 28,-100 C 599,212 569.80198,153.26733 511,114 476.36919,94.00499 441.34845,82.30742 401.8418,80.92188 Z M 387,113 c 95,0 176,72 176,162 0,49 -24,91 -62,122 -6,4 -6,9 1,10 49,4 108,13 157,18 38,3 75,-3 107,-24 3,-2 4,0 6,6 4,16 5,35 4,54 -4,83 -38,161 -94,217 -59,61 -142,88 -242,88 -84,0 -157,-21 -206,-70 -33,-33 -50,-76 -50,-123 -1,-56 27,-101 71,-141 13,-12 20,-23 19,-35 -1,-10 -10,-20 -21,-30 -18,-19 -33,-38 -41,-59 -9,-24 -6,-48 6,-76 23,-64 92,-119 169,-119 z" fill="#06368e" />
   </g>
   <g transform="translate(-66,-96)">
@@ -19,6 +19,6 @@
     <path d="m 537,715 c 0,-5 1,-9 6,-12 l 11,-8 c 2,-1 5,-2 8,-2 h 24 c 10,0 18,8 18,18 v 103 c 0,10 -6,17 -16,19 l -30,3 c -12,2 -21,-6 -21,-17 z" />
     <path d="m 625,653 c 0,-7 3,-11 9,-15 l 8,-5 c 2,-1 5,-1 8,-1 h 24 c 11,0 19,9 19,19 v 128 c 0,8 -3,14 -10,18 -13,9 -27,15 -39,20 -10,4 -19,-2 -19,-12 z" />
   </g></svg>
-  <text x="80" y="41" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="600" fill="#e6edf3">duckfn-quantstats</text>
-  <text x="80" y="62" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#9198a1">Backtest metrics from quantstats-rs.</text>
+  <text x="62" y="33" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#e6edf3">duckfn-quantstats</text>
+  <text x="62" y="53" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#9198a1">Backtest metrics in SQL.</text>
 </svg>

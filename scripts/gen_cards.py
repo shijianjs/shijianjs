@@ -23,16 +23,20 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CARDS = os.path.join(ROOT, "assets", "cards")
 
-CARD_W, CARD_H = 390, 90
-GAP = 16
+CARD_W, CARD_H = 260, 70
+GAP = 10
 CANVAS_W, CANVAS_H = CARD_W + GAP, CARD_H + GAP
 
-PAD = 20
-LOGO_BOX = 44
-LOGO_INSET = 5
-TEXT_X = PAD + LOGO_BOX + 16
-NAME_Y = 41
-DESC_Y = 62
+PAD = 16
+LOGO_BOX = 36
+LOGO_INSET = 4
+TEXT_X = PAD + LOGO_BOX + 10
+LOGO_Y = 17
+NAME_Y = 33
+DESC_X = TEXT_X
+DESC_Y = 53
+NAME_SIZE = 13
+DESC_SIZE = 11.5
 
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
 
@@ -51,60 +55,60 @@ GITHUB_PATH = (
 # sibling clone) or None for the GitHub fallback mark.
 PROJECTS = [
     ("duckfn",
-     "Write DuckDB extensions in plain Rust.",
+     "DuckDB extensions in plain Rust.",
      "用纯 Rust 写 DuckDB 扩展。",
      "../duckfn/docs/static/img/duckfn-logo.svg"),
     ("duckfn-kuva",
-     "SVG charts from SQL, seaborn semantics.",
-     "一条 SQL 出一张 SVG 统计图。",
+     "SVG charts from SQL.",
+     "一条 SQL 出一张 SVG 图。",
      "../duckfn-kuva/docs/static/img/logo.svg"),
     ("duckfn-palette",
-     "160 color functions, 44 color spaces.",
-     "160 个颜色函数、44 个色彩空间。",
+     "160 color functions for SQL.",
+     "160 个颜色函数。",
      "../duckfn-palette/docs/static/img/logo.svg"),
     ("duckfn-statrs",
      "statrs statistics, in SQL.",
-     "把 statrs 的统计计算搬进 SQL。",
+     "把 statrs 统计搬进 SQL。",
      "../duckfn-statrs/docs/static/img/logo.svg"),
     ("duckfn-quantstats",
-     "Backtest metrics from quantstats-rs.",
-     "SQL 里算量化回测指标。",
+     "Backtest metrics in SQL.",
+     "SQL 里算回测指标。",
      "../duckfn-quantstats/docs/static/img/logo.svg"),
     ("duckfn-open",
      "Open paths and URLs from SQL.",
      "在 SQL 里打开路径和 URL。",
      "../duckfn-open/docs/static/img/logo.svg"),
     ("ktjs-vaadin",
-     "Kotlin wrappers for Vaadin web components.",
-     "Vaadin Web Components 的 Kotlin 封装。",
+     "Vaadin web components in Kotlin.",
+     "Vaadin 组件的 Kotlin 封装。",
      "../ktjs-vaadin/docs/src/jsMain/resources/static/img/ktjs-vaadin-logo.svg"),
     ("ktjs-echarts",
-     "Kotlin wrappers for the echarts ecosystem.",
-     "echarts 生态的 Kotlin 封装。",
+     "echarts wrappers for Kotlin/JS.",
+     "echarts 的 Kotlin 封装。",
      "../ktjs-echarts/docs/src/jsMain/resources/static/img/ktjs-echarts-logo.svg"),
     ("ktjs-iconify",
-     "Kotlin wrappers for Iconify packages.",
-     "Iconify 生态的 Kotlin 封装。",
+     "Iconify packages in Kotlin/JS.",
+     "Iconify 的 Kotlin 封装。",
      "../ktjs-iconify/docs/src/jsMain/resources/static/img/ktjs-iconify-logo.svg"),
     ("siyuan-plugin-markmap-view",
-     "Show a note as a markmap mind map.",
-     "把当前笔记显示成思维导图。",
+     "Notes as a markmap mind map.",
+     "笔记转成思维导图。",
      "../siyuan-plugin-markmap-view/icon.png"),
     ("siyuan-plugin-iconify-emoji",
-     "Iconify icons in the emoji picker.",
-     "在思源 emoji 面板里用 Iconify。",
+     "Iconify in the emoji picker.",
+     "emoji 面板里用 Iconify。",
      "../siyuan-plugin-iconify-emoji/icon.png"),
     ("maven-central-publishing",
-     "One Maven Central bundle per release.",
-     "多个项目的归档合并成一次发布。",
+     "One Maven Central bundle.",
+     "合并成一次 Maven 发布。",
      None),
     ("dev-agent-skills",
-     "Agent Skills I use, installable via npx.",
-     "自用的 Agent Skills 集合。",
+     "Agent Skills, installed via npx.",
+     "自用的 Agent Skills。",
      None),
     ("userscripts",
-     "Tampermonkey scripts and Stylus styles.",
-     "自用油猴脚本和 Stylus 样式。",
+     "Tampermonkey scripts and styles.",
+     "油猴脚本和 Stylus 样式。",
      None),
 ]
 
@@ -177,8 +181,8 @@ def card_svg(name, desc, logo_path, theme):
   <rect x="0.5" y="0.5" width="{rw}" height="{rh}" rx="10" fill="{bg}" stroke="{stroke}"/>
   <rect x="{px}" y="{py}" width="{lb}" height="{lb}" rx="12" fill="{tile}"/>
   <svg{xlink} x="{lx}" y="{ly}" width="{li}" height="{li}" viewBox="{vb}" preserveAspectRatio="xMidYMid meet">{inner}</svg>
-  <text x="{tx}" y="{ny}" font-family="{font}" font-size="15.5" font-weight="600" fill="{name_color}">{name}</text>
-  <text x="{tx}" y="{dy}" font-family="{font}" font-size="12.5" fill="{desc_color}">{desc}</text>
+  <text x="{tx}" y="{ny}" font-family="{font}" font-size="{name_size}" font-weight="600" fill="{name_color}">{name}</text>
+  <text x="{dx}" y="{dy}" font-family="{font}" font-size="{desc_size}" fill="{desc_color}">{desc}</text>
 </svg>
 """.format(
         cw=CANVAS_W, ch=CANVAS_H,
@@ -186,10 +190,11 @@ def card_svg(name, desc, logo_path, theme):
         bg=colors["bg"], stroke=colors["stroke"], tile=colors["tile"],
         name_color=colors["name"], desc_color=colors["desc"],
         rw=CARD_W - 1, rh=CARD_H - 1,
-        px=PAD, py=(CARD_H - LOGO_BOX) // 2, lb=LOGO_BOX,
-        lx=PAD + LOGO_INSET, ly=(CARD_H - LOGO_BOX) // 2 + LOGO_INSET,
+        px=PAD, py=LOGO_Y, lb=LOGO_BOX,
+        lx=PAD + LOGO_INSET, ly=LOGO_Y + LOGO_INSET,
         li=LOGO_BOX - 2 * LOGO_INSET,
-        tx=TEXT_X, ny=NAME_Y, dy=DESC_Y,
+        tx=TEXT_X, dx=DESC_X, ny=NAME_Y, dy=DESC_Y,
+        name_size=NAME_SIZE, desc_size=DESC_SIZE,
         vb=view_box, inner=inner, xlink=xlink,
     )
 

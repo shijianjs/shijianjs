@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="406" height="106" viewBox="0 0 406 106" role="img" aria-label="duckfn-kuva">
-  <rect x="0.5" y="0.5" width="389" height="89" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
-  <rect x="20" y="23" width="44" height="44" rx="12" fill="#ffffff"/>
-  <svg x="25" y="28" width="34" height="34" viewBox="60.62 60.35 920.18 920.18" preserveAspectRatio="xMidYMid meet"><g>
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="80" viewBox="0 0 270 80" role="img" aria-label="duckfn-kuva">
+  <rect x="0.5" y="0.5" width="259" height="69" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="16" y="17" width="36" height="36" rx="12" fill="#ffffff"/>
+  <svg x="20" y="21" width="28" height="28" viewBox="60.62 60.35 920.18 920.18" preserveAspectRatio="xMidYMid meet"><g>
     <path d="M 371.73267,120.66337 C 320.73267,139.66337 279,177 251,216 c -16,23 -28,47 -36,72 -7,19 -20,35 -26,55 15,30 30,58 47,81 8,12 17,22 28,33 4,4 3,9 -2,13 -28,24 -56,51 -77,81 -28,42 -43,88 -42,138 0,91 46,160 120,198 63,33 143,47 233,47 83,0 158,-9 223,-37 64,-27 116,-68 157,-121 38,-51 64,-110 70,-168 2,-24 0,-50 -8,-68 -5,-10 -12,-12 -20,-7 -11,7 -19,17 -31,26 14,-27 23,-59 23,-92 -1,-33 -11,-66 -30,-78 -14,-9 -27,-6 -43,7 -59,47 -125,72 -193,51 23,-34 37,-75 37,-118 0,-58 -26,-114 -70,-157 -41.77781,-38.33053 -42.15884,-38.85183 -86,-55 -44.12488,-14.37477 -97.75931,-13.68062 -153.26733,3.66337 z M 444,154 c 101,-2 187,73 187,171 1,57 -27,106 -75,136 -5,3 -4,10 2,12 56,19 93,30 143,29 49,0 96,-16 137,-41 5,-4 9,-2 9,5 -1,70 -31,132 -81,162 -5,3 -4,10 2,11 32,8 64,5 91,-4 5,-3 8,0 6,7 -18,84 -64,157 -129,199 -61,41 -142,54 -237,53 -97,0 -174,-17 -227,-53 -53,-37 -83,-89 -83,-152 -1,-69 32,-126 84,-174 21,-20 44,-35 44,-54 0,-15 -11,-26 -23,-37 -18,-18 -30,-36 -38,-57 -9,-26 -8,-55 3,-83 30,-78 103,-130 185,-130 z" fill="#063798" />
   </g>
   <g>
@@ -23,6 +23,6 @@
     <path fill="#ff9800" d="M379 762C379 778 366 791 351 791 335 791 323 778 323 762 323 746 335 733 351 733 366 733 379 746 379 762Z" />
     <path fill="#ff9800" d="M480 727C480 743 468 755 453 755 438 755 425 743 425 727 425 712 438 699 453 699 468 699 480 712 480 727Z" />
   </g></svg>
-  <text x="80" y="41" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="600" fill="#1f2328">duckfn-kuva</text>
-  <text x="80" y="62" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#59636e">SVG charts from SQL, seaborn semantics.</text>
+  <text x="62" y="33" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1f2328">duckfn-kuva</text>
+  <text x="62" y="53" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#59636e">SVG charts from SQL.</text>
 </svg>

@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="406" height="106" viewBox="0 0 406 106" role="img" aria-label="duckfn-palette">
-  <rect x="0.5" y="0.5" width="389" height="89" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
-  <rect x="20" y="23" width="44" height="44" rx="12" fill="#ffffff"/>
-  <svg x="25" y="28" width="34" height="34" viewBox="32.21 42.96 990.05 990.05" preserveAspectRatio="xMidYMid meet"><g>
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="80" viewBox="0 0 270 80" role="img" aria-label="duckfn-palette">
+  <rect x="0.5" y="0.5" width="259" height="69" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="16" y="17" width="36" height="36" rx="12" fill="#ffffff"/>
+  <svg x="20" y="21" width="28" height="28" viewBox="32.21 42.96 990.05 990.05" preserveAspectRatio="xMidYMid meet"><g>
     <path d="M 350.18812,97 C 276.12871,126.33663 224,178 201,250 c -4,12 -2.19802,1.45545 -10.46535,32 -16.68072,42.80234 -19.56584,77.0806 35.46535,138 8,9 16,18 26,28 4,4 4,8 -1,12 -54,39 -97,82 -120,140 -19,49 -27,113 -8,176 22,72 72,133 143,170 62,34 138,49 226,50 79,2 162,-4 235,-35 79,-33 144,-91 186,-175 32,-63 55,-143 52,-209 -1,-32 -8,-68 -23,-72 -7,-2 -14,3 -23,12 9,-37 11,-81 -5,-115 -9,-20 -24,-34 -42,-33 -13,0 -28,12 -44,23 -53,37 -119,49 -185,32 28,-36 45,-78 45,-122 C 689,239 657,181 606,142 576.64133,111.84414 551.3019,100.48973 513.12871,88 470.81675,76.988584 410.70873,73.967082 350.18812,97 Z M 434,135 c 106,-2 194,72 195,163 1,58 -31,108 -81,142 -7,5 -9,13 -1,17 37,9 74,18 108,22 78,11 152,-12 203,-49 5,-5 9,-1 11,6 13,49 -2,114 -37,153 -5,5 -11,9 -8,14 3,9 49,-5 76,-19 6,-5 9,-2 8,7 -5,64 -23,129 -55,185 -36,66 -93,112 -161,139 -56,22 -121,25 -180,25 -88,1 -167,-14 -227,-47 -64,-36 -105,-93 -114,-160 -11,-69 10,-133 54,-183 23,-28 49,-50 75,-68 15,-11 22,-25 19,-38 -2,-10 -9,-18 -18,-27 -19,-19 -33,-39 -42,-63 -14,-33 -18,-61 -9,-91 19,-71 97,-128 184,-128 z" fill="#063594" />
   </g>
   <g>
@@ -25,6 +25,6 @@
   <g>
     <path fill="#fdfdfd" d="M559 783C559 809 538 829 512 829 486 829 465 809 465 783 465 757 486 737 512 737 538 737 559 757 559 783Z" />
   </g></svg>
-  <text x="80" y="41" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15.5" font-weight="600" fill="#1f2328">duckfn-palette</text>
-  <text x="80" y="62" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12.5" fill="#59636e">160 color functions, 44 color spaces.</text>
+  <text x="62" y="33" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1f2328">duckfn-palette</text>
+  <text x="62" y="53" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#59636e">160 color functions for SQL.</text>
 </svg>
