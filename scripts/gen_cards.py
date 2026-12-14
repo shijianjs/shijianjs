@@ -2,14 +2,18 @@
 """Generate the project card SVGs and the two profile READMEs.
 
 Each card is a standalone SVG: logo on the left, project name and a one-line
-description on the right.  Cards are drawn on a canvas that is 16 px wider and
-taller than the visible card, so that neighbouring cards keep a 16 px gutter
-without any spacer element in the README.
+description on the right.  A card is drawn on a canvas that is 10 px wider and
+taller than the visible panel, so neighbouring cards keep a gutter without any
+spacer element in the README; three cards fit in a standard README column.
 
-Logos are read from the local clones of the sibling repositories
-(``../<repo>/...``), so re-running this script picks up logo updates.  Raster
-logos are embedded as data URIs; the fallback GitHub mark is the Iconify
-``mdi/github`` path.
+A light and a dark variant are written for every card and the READMEs pick
+between them with ``<picture><source media="(prefers-color-scheme: dark)">``,
+which is the only theming hook GitHub leaves to README images.
+
+Every project listed in ``PROJECTS`` is a non-fork repository of the account.
+Logos are read from the local clones of those repositories (``../<repo>/...``),
+so re-running this script picks up logo updates.  Raster logos are embedded as
+data URIs; repositories without a logo get the Iconify ``mdi/github`` mark.
 
 Usage (from the repository root):
 
@@ -51,72 +55,117 @@ GITHUB_PATH = (
     "1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
 )
 
-# name, english description, chinese description, logo source (relative to the
-# sibling clone) or None for the GitHub fallback mark.
-PROJECTS = [
-    ("duckfn",
-     "DuckDB extensions in plain Rust.",
-     "用纯 Rust 写 DuckDB 扩展。",
-     "../duckfn/docs/static/img/duckfn-logo.svg"),
-    ("duckfn-kuva",
-     "SVG charts from SQL.",
-     "一条 SQL 出一张 SVG 图。",
-     "../duckfn-kuva/docs/static/img/logo.svg"),
-    ("duckfn-palette",
-     "160 color functions for SQL.",
-     "160 个颜色函数。",
-     "../duckfn-palette/docs/static/img/logo.svg"),
-    ("duckfn-statrs",
-     "statrs statistics, in SQL.",
-     "把 statrs 统计搬进 SQL。",
-     "../duckfn-statrs/docs/static/img/logo.svg"),
-    ("duckfn-quantstats",
-     "Backtest metrics in SQL.",
-     "SQL 里算回测指标。",
-     "../duckfn-quantstats/docs/static/img/logo.svg"),
-    ("duckfn-open",
-     "Open paths and URLs from SQL.",
-     "在 SQL 里打开路径和 URL。",
-     "../duckfn-open/docs/static/img/logo.svg"),
-    ("ktjs-vaadin",
-     "Vaadin web components in Kotlin.",
-     "Vaadin 组件的 Kotlin 封装。",
-     "../ktjs-vaadin/docs/src/jsMain/resources/static/img/ktjs-vaadin-logo.svg"),
-    ("ktjs-echarts",
-     "echarts wrappers for Kotlin/JS.",
-     "echarts 的 Kotlin 封装。",
-     "../ktjs-echarts/docs/src/jsMain/resources/static/img/ktjs-echarts-logo.svg"),
-    ("ktjs-iconify",
-     "Iconify packages in Kotlin/JS.",
-     "Iconify 的 Kotlin 封装。",
-     "../ktjs-iconify/docs/src/jsMain/resources/static/img/ktjs-iconify-logo.svg"),
-    ("siyuan-plugin-markmap-view",
-     "Notes as a markmap mind map.",
-     "笔记转成思维导图。",
-     "../siyuan-plugin-markmap-view/icon.png"),
-    ("siyuan-plugin-iconify-emoji",
-     "Iconify in the emoji picker.",
-     "emoji 面板里用 Iconify。",
-     "../siyuan-plugin-iconify-emoji/icon.png"),
-    ("maven-central-publishing",
-     "One Maven Central bundle.",
-     "合并成一次 Maven 发布。",
-     None),
-    ("dev-agent-skills",
-     "Agent Skills, installed via npx.",
-     "自用的 Agent Skills。",
-     None),
-    ("userscripts",
-     "Tampermonkey scripts and styles.",
-     "油猴脚本和 Stylus 样式。",
-     None),
-]
+D = "docs/src/jsMain/resources/static/img"
+K = "docs/static/img"
+
+# name: (english description, chinese description, logo source relative to the
+# sibling clone, or None for the GitHub fallback mark)
+PROJECTS = {
+    # DuckDB extensions
+    "duckfn": ("Write DuckDB extensions in Rust.", "用 Rust 写 DuckDB 扩展。",
+               "../duckfn/" + K + "/duckfn-logo.svg"),
+    "duckfn-extension-template": ("Template for duckfn extensions.", "duckfn 扩展的项目模板。",
+                                  "../duckfn-extension-template/" + K + "/logo.svg"),
+    "duckfn-kuva": ("SVG charts from SQL.", "一条 SQL 出一张 SVG 图。",
+                    "../duckfn-kuva/" + K + "/logo.svg"),
+    "duckfn-palette": ("160 color functions for SQL.", "160 个颜色函数。",
+                       "../duckfn-palette/" + K + "/logo.svg"),
+    "duckfn-statrs": ("statrs statistics, in SQL.", "把 statrs 统计搬进 SQL。",
+                      "../duckfn-statrs/" + K + "/logo.svg"),
+    "duckfn-quantstats": ("Backtest metrics in SQL.", "SQL 里算回测指标。",
+                          "../duckfn-quantstats/" + K + "/logo.svg"),
+    "duckfn-open": ("Open paths and URLs from SQL.", "在 SQL 里打开路径和 URL。",
+                    "../duckfn-open/" + K + "/logo.svg"),
+    # Kotlin/JS wrappers
+    "ktjs-vaadin": ("Vaadin web components in Kotlin.", "Vaadin 组件的 Kotlin 封装。",
+                    "../ktjs-vaadin/" + D + "/ktjs-vaadin-logo.svg"),
+    "ktjs-echarts": ("echarts wrappers for Kotlin/JS.", "echarts 的 Kotlin 封装。",
+                     "../ktjs-echarts/" + D + "/ktjs-echarts-logo.svg"),
+    "ktjs-iconify": ("Iconify packages in Kotlin/JS.", "Iconify 的 Kotlin 封装。",
+                     "../ktjs-iconify/" + D + "/ktjs-iconify-logo.svg"),
+    "ktjs-aggrid": ("AG Grid Community in Kotlin/JS.", "AG Grid 的 Kotlin 封装。",
+                    "../ktjs-aggrid/" + D + "/ktjs-aggrid-logo.svg"),
+    "ktjs-anime": ("anime.js animations in Kotlin.", "anime.js 动画的封装。",
+                   "../ktjs-anime/" + D + "/ktjs-anime-logo.svg"),
+    "ktjs-anser": ("ANSI to HTML, in Kotlin/JS.", "ANSI 转 HTML 的封装。",
+                   "../ktjs-anser/" + D + "/ktjs-anser-logo.svg"),
+    "ktjs-bpmn": ("bpmn-js viewer and modeler.", "bpmn-js 的 Kotlin 绑定。",
+                  "../ktjs-bpmn/" + D + "/ktjs-bpmn-logo.svg"),
+    "ktjs-dockview": ("Dockview panels in Kotlin/JS.", "Dockview 面板的封装。",
+                      "../ktjs-dockview/" + D + "/ktjs-dockview-logo.svg"),
+    "ktjs-fullcalendar": ("FullCalendar 7 in Kotlin/JS.", "FullCalendar 的封装。",
+                          "../ktjs-fullcalendar/" + D + "/ktjs-fullcalendar-logo.svg"),
+    "ktjs-gridstack": ("GridStack dashboard layouts.", "GridStack 布局的封装。",
+                       "../ktjs-gridstack/" + D + "/ktjs-gridstack-logo.svg"),
+    "ktjs-gsap": ("GSAP core and free plugins.", "GSAP 动画的封装。",
+                  "../ktjs-gsap/" + D + "/ktjs-gsap-logo.svg"),
+    "ktjs-logic-flow": ("LogicFlow flow chart editor.", "LogicFlow 流程图的绑定。",
+                        "../ktjs-logic-flow/" + D + "/ktjs-logic-flow-logo.svg"),
+    "ktjs-mermaid": ("mermaid diagrams in Kotlin/JS.", "mermaid 图表的封装。",
+                     "../ktjs-mermaid/" + D + "/ktjs-mermaid-logo.svg"),
+    "ktjs-monaco-editor": ("monaco-editor in Kotlin/JS.", "monaco 编辑器的封装。",
+                           "../ktjs-monaco-editor/" + D + "/ktjs-monaco-editor-logo.svg"),
+    "ktjs-photoswipe": ("PhotoSwipe 5 image galleries.", "PhotoSwipe 图库的封装。",
+                        "../ktjs-photoswipe/" + D + "/ktjs-photoswipe-logo.svg"),
+    "ktjs-sortable": ("SortableJS drag and drop.", "SortableJS 拖拽的封装。",
+                      "../ktjs-sortable/" + D + "/ktjs-sortable-logo.svg"),
+    "ktjs-tiptap": ("Tiptap rich text editor.", "Tiptap 富文本的封装。",
+                    "../ktjs-tiptap/" + D + "/ktjs-tiptap-logo.svg"),
+    "ktjs-vtable": ("VTable grids in Kotlin/JS.", "VTable 表格的封装。",
+                    "../ktjs-vtable/" + D + "/ktjs-vtable-logo.svg"),
+    "ktjs-xterm": ("xterm.js terminals in Kotlin/JS.", "xterm.js 终端的封装。",
+                   "../ktjs-xterm/" + D + "/ktjs-xterm-logo.svg"),
+    "ktjs-oop-react": ("oop-react's model for Kotlin/JS.", "oop-react 的 Kotlin 版。",
+                       "../ktjs-oop-react/" + D + "/ktjs-oop-react-logo.svg"),
+    # Kotlin/JS toolkits
+    "ktjs-dom-kit": ("Helpers for Web Components.", "手写 Web Components 的工具。",
+                     "../ktjs-dom-kit/" + D + "/ktjs-dom-kit-logo.svg"),
+    "ktjs-docusaurus": ("Docusaurus in Kotlin/JS.", "用 Kotlin/JS 写文档站。",
+                        "../ktjs-docusaurus/" + D + "/ktjs-docusaurus-logo.svg"),
+    "ktjs-wrapper-template": ("Scaffold for a JS wrapper.", "Kotlin/JS 封装的脚手架。",
+                              "../ktjs-wrapper-template/" + D + "/ktjs-wrapper-template-logo.svg"),
+    # Kotlin Multiplatform
+    "kmp-duckdb": ("DuckDB and Arrow for Kotlin.", "Kotlin 里的 DuckDB 与 Arrow。",
+                   "../kmp-duckdb/" + D + "/kmp-duckdb-logo.svg"),
+    "kmp-hutool": ("Hutool utilities for KMP.", "Hutool 工具的 KMP 版。",
+                   "../kmp-hutool/" + D + "/kmp-hutool-logo.svg"),
+    "kmp-reflect": ("Reflection for KMP, via KSP.", "KMP 的编译期反射。",
+                    "../kmp-reflect/" + D + "/kmp-reflect-logo.svg"),
+    # SiYuan plugins
+    "siyuan-plugin-markmap-view": ("Notes as a markmap mind map.", "笔记转成思维导图。",
+                                   "../siyuan-plugin-markmap-view/icon.png"),
+    "siyuan-plugin-iconify-emoji": ("Iconify in the emoji picker.", "emoji 面板里用 Iconify。",
+                                    "../siyuan-plugin-iconify-emoji/icon.png"),
+    # Apps and tools
+    "oop-react": ("React without hooks.", "不用 hooks 的 React。",
+                  "../oop-react/" + K + "/logo.png"),
+    "antdv-next-wc": ("Ant Design Vue as elements.", "Ant Design Vue 的 Web 组件。", None),
+    "keepass-github-secrets": ("KeePass fields to GitHub.", "把 KeePass 字段推到 GitHub。", None),
+    "maven-central-publishing": ("One Maven Central bundle.", "合并成一次 Maven 发布。",
+                                 "../maven-central-publishing/.idea/icon.svg"),
+    "dev-agent-skills": ("Agent Skills, installed via npx.", "自用的 Agent Skills。", None),
+    "userscripts": ("Tampermonkey scripts and styles.", "油猴脚本和 Stylus 样式。", None),
+}
 
 SECTIONS = [
-    ("DuckDB extensions", "DuckDB 扩展", PROJECTS[0:6]),
-    ("Kotlin/JS wrappers", "Kotlin/JS 包装", PROJECTS[6:9]),
-    ("SiYuan plugins", "思源笔记插件", PROJECTS[9:11]),
-    ("Tools I use myself", "自用工具", PROJECTS[11:14]),
+    ("DuckDB extensions", "DuckDB 扩展", [
+        "duckfn", "duckfn-extension-template", "duckfn-kuva", "duckfn-palette",
+        "duckfn-statrs", "duckfn-quantstats", "duckfn-open"]),
+    ("Kotlin/JS wrappers", "Kotlin/JS 封装", [
+        "ktjs-vaadin", "ktjs-echarts", "ktjs-iconify", "ktjs-aggrid", "ktjs-anime",
+        "ktjs-anser", "ktjs-bpmn", "ktjs-dockview", "ktjs-fullcalendar", "ktjs-gridstack",
+        "ktjs-gsap", "ktjs-logic-flow", "ktjs-mermaid", "ktjs-monaco-editor",
+        "ktjs-photoswipe", "ktjs-sortable", "ktjs-tiptap", "ktjs-vtable", "ktjs-xterm",
+        "ktjs-oop-react"]),
+    ("Kotlin/JS toolkits", "Kotlin/JS 工具链", [
+        "ktjs-dom-kit", "ktjs-docusaurus", "ktjs-wrapper-template"]),
+    ("Kotlin Multiplatform", "Kotlin Multiplatform", [
+        "kmp-duckdb", "kmp-hutool", "kmp-reflect"]),
+    ("SiYuan plugins", "思源笔记插件", [
+        "siyuan-plugin-markmap-view", "siyuan-plugin-iconify-emoji"]),
+    ("Apps and tools", "应用与工具", [
+        "oop-react", "antdv-next-wc", "keepass-github-secrets",
+        "maven-central-publishing", "dev-agent-skills", "userscripts"]),
 ]
 
 THEMES = {
@@ -207,7 +256,7 @@ def esc(text):
 def write_cards():
     for lang in ("en", "zh"):
         os.makedirs(os.path.join(CARDS, lang), exist_ok=True)
-    for name, en, zh, logo in PROJECTS:
+    for name, (en, zh, logo) in PROJECTS.items():
         for lang, desc in (("en", en), ("zh", zh)):
             for theme in ("light", "dark"):
                 path = os.path.join(CARDS, lang, "%s-%s.svg" % (name, theme))
@@ -218,7 +267,7 @@ def write_cards():
 
 def cards_html(projects, lang):
     cards = []
-    for name, _, _, _ in projects:
+    for name in projects:
         cards.append(
             '<a href="https://github.com/shijianjs/{0}"><picture>'
             '<source media="(prefers-color-scheme: dark)" srcset="assets/cards/{1}/{0}-dark.svg">'

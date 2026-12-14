@@ -21,5 +21,5 @@
      d="m 69.91719,266.06977 3,1 -2,3 z"
      id="path14" /></svg>
   <text x="62" y="33" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1f2328">duckfn</text>
-  <text x="62" y="53" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#59636e">用纯 Rust 写 DuckDB 扩展。</text>
+  <text x="62" y="53" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#59636e">用 Rust 写 DuckDB 扩展。</text>
 </svg>

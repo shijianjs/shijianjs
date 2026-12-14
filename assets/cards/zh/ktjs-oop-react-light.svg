@@ -1,0 +1,469 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="80" viewBox="0 0 270 80" role="img" aria-label="ktjs-oop-react">
+  <rect x="0.5" y="0.5" width="259" height="69" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="16" y="17" width="36" height="36" rx="12" fill="#ffffff"/>
+  <svg xmlns:xlink="http://www.w3.org/1999/xlink" x="20" y="21" width="28" height="28" viewBox="0 0 1024 1024" preserveAspectRatio="xMidYMid meet"><defs
+     id="defs29">
+    <linearGradient
+       id="orbit-top"
+       x1="248"
+       y1="512"
+       x2="777"
+       y2="512"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#009cff"
+         id="stop1" />
+      <stop
+         offset="0.5"
+         stop-color="#087dff"
+         id="stop2" />
+      <stop
+         offset="1"
+         stop-color="#4a5aff"
+         id="stop3" />
+    </linearGradient>
+    <linearGradient
+       id="orbit-bottom"
+       x1="269"
+       y1="0"
+       x2="899"
+       y2="0"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#00b9e9"
+         id="stop4" />
+      <stop
+         offset="0.52"
+         stop-color="#209cf9"
+         id="stop5" />
+      <stop
+         offset="1"
+         stop-color="#443df8"
+         id="stop6" />
+    </linearGradient>
+    <linearGradient
+       id="orbit-ascending"
+       x1="85"
+       y1="512"
+       x2="939"
+       y2="512"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#00c9e9"
+         id="stop7" />
+      <stop
+         offset="0.5"
+         stop-color="#039af8"
+         id="stop8" />
+      <stop
+         offset="1"
+         stop-color="#6651ff"
+         id="stop9" />
+    </linearGradient>
+    <linearGradient
+       id="orbit-inner"
+       x1="160"
+       y1="512"
+       x2="864"
+       y2="512"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         stop-color="#0099ff"
+         id="stop10" />
+      <stop
+         offset="0.48"
+         stop-color="#0088ff"
+         id="stop11" />
+      <stop
+         offset="1"
+         stop-color="#087cff"
+         id="stop12" />
+    </linearGradient>
+    <linearGradient
+       id="link-fade"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0">
+      <stop
+         stop-color="#a9dfff"
+         stop-opacity="0"
+         id="stop13" />
+      <stop
+         offset="1"
+         stop-color="#a9dfff"
+         stop-opacity="0.3"
+         id="stop14" />
+    </linearGradient>
+    <linearGradient
+       id="panel-fill"
+       x1="0"
+       y1="0"
+       x2="0"
+       y2="1">
+      <stop
+         stop-color="#f3f8fd"
+         id="stop15" />
+      <stop
+         offset="1"
+         stop-color="#e9f3fc"
+         id="stop16" />
+    </linearGradient>
+    <linearGradient
+       id="panel-edge"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="1">
+      <stop
+         stop-color="#e5f4ff"
+         id="stop17" />
+      <stop
+         offset="0.42"
+         stop-color="#9fcdfb"
+         id="stop18" />
+      <stop
+         offset="1"
+         stop-color="#4b9ff3"
+         id="stop19" />
+    </linearGradient>
+    <linearGradient
+       id="panel-bevel"
+       x1="0"
+       y1="0"
+       x2="0"
+       y2="1">
+      <stop
+         stop-color="#f5f9fc"
+         id="stop20" />
+      <stop
+         offset="1"
+         stop-color="#e4f0fc"
+         id="stop21" />
+    </linearGradient>
+    <linearGradient
+       id="hub-edge"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0">
+      <stop
+         stop-color="#d4e9fc"
+         id="stop22" />
+      <stop
+         offset="0.5"
+         stop-color="#8dc1f8"
+         id="stop23" />
+      <stop
+         offset="1"
+         stop-color="#087eff"
+         id="stop24" />
+    </linearGradient>
+    <linearGradient
+       id="hub-face"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="1">
+      <stop
+         stop-color="#f1f7fc"
+         id="stop25" />
+      <stop
+         offset="1"
+         stop-color="#e7f1fc"
+         id="stop26" />
+    </linearGradient>
+    <linearGradient
+       id="hub-neck"
+       x1="0"
+       y1="0"
+       x2="1"
+       y2="0">
+      <stop
+         stop-color="#b3d8fb"
+         id="stop27" />
+      <stop
+         offset="0.42"
+         stop-color="#e7f4ff"
+         id="stop28" />
+      <stop
+         offset="1"
+         stop-color="#c9e5ff"
+         id="stop29" />
+    </linearGradient>
+    <path
+       id="orbit-ring"
+       fill-rule="evenodd"
+       d="M512 19C654 19 773 239 773 512 773 785 654 1005 512 1005 370 1005 251 785 251 512 251 239 370 19 512 19ZM512 83C400 83 315 282 315 512 315 742 400 931 512 931 624 931 711 742 711 512 711 282 624 83 512 83Z" />
+    <linearGradient
+       xlink:href="#orbit-inner"
+       id="linearGradient66"
+       gradientUnits="userSpaceOnUse"
+       x1="160"
+       y1="512"
+       x2="864"
+       y2="512" />
+    <linearGradient
+       xlink:href="#orbit-bottom"
+       id="linearGradient67"
+       gradientUnits="userSpaceOnUse"
+       x1="837.06708"
+       y1="138.10081"
+       x2="277.96384"
+       y2="1048.2511" />
+    <linearGradient
+       xlink:href="#orbit-inner"
+       id="linearGradient66-7"
+       gradientUnits="userSpaceOnUse"
+       x1="160"
+       y1="512"
+       x2="864"
+       y2="512" />
+    <linearGradient
+       xlink:href="#orbit-bottom"
+       id="linearGradient67-2"
+       gradientUnits="userSpaceOnUse"
+       x1="1050.1318"
+       y1="574.47528"
+       x2="-97.645805"
+       y2="655.57202" />
+    <linearGradient
+       xlink:href="#orbit-bottom"
+       id="linearGradient68"
+       gradientUnits="userSpaceOnUse"
+       x1="269"
+       y1="0"
+       x2="937.01978"
+       y2="969.50494" />
+  </defs>
+  <g
+     id="vertical-orbit">
+    <use
+       href="#orbit-ring"
+       fill="url(#orbit-top)"
+       id="use29" />
+  </g>
+  <g
+     id="ascending-orbit">
+    <path
+       fill="url(#orbit-ascending)"
+       fill-rule="evenodd"
+       d="M512 19C654 19 773 239 773 512 773 785 654 1005 512 1005 370 1005 251 785 251 512 251 239 370 19 512 19ZM512 83C400 83 315 282 315 512 315 742 400 931 512 931 624 931 711 742 711 512 711 282 624 83 512 83Z"
+       id="path30" />
+  </g>
+  <g
+     id="ascending-orbit-inner">
+    <path
+       fill="url(#orbit-inner)"
+       fill-rule="evenodd"
+       d="M512 19C654 19 773 239 773 512 773 785 654 1005 512 1005 370 1005 251 785 251 512 251 239 370 19 512 19ZM512 83C400 83 315 282 315 512 315 742 400 931 512 931 624 931 711 742 711 512 711 282 624 83 512 83Z"
+       id="path31" />
+  </g>
+  <g
+     id="descending-orbit">
+    <path
+       fill="url(#orbit-inner)"
+       fill-rule="evenodd"
+       d="M512 19C654 19 773 239 773 512 773 785 654 1005 512 1005 370 1005 251 785 251 512 251 239 370 19 512 19ZM512 83C400 83 315 282 315 512 315 742 400 931 512 931 624 931 711 742 711 512 711 282 624 83 512 83Z"
+       id="path33" />
+    <path
+       fill="url(#orbit-bottom)"
+       fill-rule="evenodd"
+       d="M512 19C654 19 773 239 773 512 773 785 654 1005 512 1005 370 1005 251 785 251 512 251 239 370 19 512 19ZM512 83C400 83 315 282 315 512 315 742 400 931 512 931 624 931 711 742 711 512 711 282 624 83 512 83Z"
+       id="path34"
+       style="fill:url(#linearGradient68)" />
+  </g>
+  <g
+     id="descending-orbit-5"
+     transform="rotate(-60.59647,496.11559,517.45891)">
+    <path
+       fill="url(#orbit-inner)"
+       fill-rule="evenodd"
+       d="m 512,19 c 142,0 261,220 261,493 0,273 -119,493 -261,493 C 370,1005 251,785 251,512 251,239 370,19 512,19 Z m 0,64 C 400,83 315,282 315,512 315,742 400,931 512,931 624,931 711,742 711,512 711,282 624,83 512,83 Z"
+       id="path33-5"
+       style="fill:url(#linearGradient66)" />
+    <path
+       fill="url(#orbit-bottom)"
+       fill-rule="evenodd"
+       d="m 512,19 c 142,0 261,220 261,493 0,273 -119,493 -261,493 C 370,1005 251,785 251,512 251,239 370,19 512,19 Z m 0,64 C 400,83 315,282 315,512 315,742 400,931 512,931 624,931 711,742 711,512 711,282 624,83 512,83 Z"
+       id="path34-1"
+       style="fill:url(#linearGradient67)" />
+  </g>
+  <g
+     id="descending-orbit-5-2"
+     transform="rotate(-118.51985,509.16154,516.89604)">
+    <path
+       fill="url(#orbit-inner)"
+       fill-rule="evenodd"
+       d="m 512,19 c 142,0 261,220 261,493 0,273 -119,493 -261,493 C 370,1005 251,785 251,512 251,239 370,19 512,19 Z m 0,64 C 400,83 315,282 315,512 315,742 400,931 512,931 624,931 711,742 711,512 711,282 624,83 512,83 Z"
+       id="path33-5-3"
+       style="fill:url(#linearGradient66-7)" />
+    <path
+       fill="url(#orbit-bottom)"
+       fill-rule="evenodd"
+       d="m 512,19 c 142,0 261,220 261,493 0,273 -119,493 -261,493 C 370,1005 251,785 251,512 251,239 370,19 512,19 Z m 0,64 C 400,83 315,282 315,512 315,742 400,931 512,931 624,931 711,742 711,512 711,282 624,83 512,83 Z"
+       id="path34-1-2"
+       style="fill:url(#linearGradient67-2)" />
+  </g>
+  <g
+     id="orbit-nodes" />
+  <g
+     id="node-depth-rims">
+    <path
+       fill="url(#panel-edge)"
+       d="M492 234H541C561 234 577 249 577 269V315C577 334 562 350 542 350H492C472 350 456 334 456 315V269C456 249 471 234 492 234Z"
+       id="path38" />
+    <path
+       fill="url(#hub-edge)"
+       d="M463 410H568C596 410 619 433 619 461V547C619 577 596 604 567 604H463C433 604 410 580 410 550V463C410 434 433 410 463 410Z"
+       id="path39" />
+    <path
+       fill="url(#panel-edge)"
+       d="M303 604H357C378 604 393 620 393 641V680C393 700 378 717 357 717H303C283 717 269 701 269 681V641C269 620 283 604 303 604Z"
+       id="path40" />
+    <path
+       fill="url(#panel-edge)"
+       d="M671 604H725C745 604 759 620 759 641V681C759 702 745 717 725 717H671C650 717 637 702 637 681V641C637 620 650 604 671 604Z"
+       id="path41" />
+  </g>
+  <g
+     id="node-connections">
+    <path
+       fill="url(#hub-neck)"
+       d="M503 339H525V414H497C501 410 503 404 503 397Z"
+       id="path42" />
+    <path
+       fill="url(#hub-bevel)"
+       d="M414 544 421 574 376 618 350 604Z"
+       id="path43" />
+    <path
+       fill="url(#hub-bevel)"
+       d="M609 544 685 604 659 619 604 574Z"
+       id="path44" />
+    <path
+       fill="#ffffff"
+       opacity="0.55"
+       d="M414 546 417 559 362 612 353 605Z"
+       id="path45" />
+    <path
+       fill="#ffffff"
+       opacity="0.48"
+       d="M612 547 680 605 673 612 608 559Z"
+       id="path46" />
+  </g>
+  <g
+     id="connection-shadows"
+     fill="#83b9f3"
+     opacity="0.5">
+    <path
+       d="M503 341H506V409H503Z"
+       id="path47" />
+    <path
+       d="M417 560 420 572 376 614 369 611Z"
+       id="path48" />
+    <path
+       d="M608 560 667 611 660 614 605 572Z"
+       id="path49" />
+  </g>
+  <g
+     id="connection-highlights"
+     fill="#ffffff"
+     opacity="0.8">
+    <path
+       d="M508 341H512V405C512 409 510 412 507 415H503C506 410 508 405 508 399Z"
+       id="path50" />
+    <path
+       d="M419 546 422 557 370 609 363 606Z"
+       id="path51" />
+    <path
+       d="M610 546 685 604 678 607 607 554Z"
+       id="path52" />
+  </g>
+  <g
+     id="upper-node">
+    <path
+       fill="url(#panel-fill)"
+       stroke="url(#panel-bevel)"
+       d="M488 236H540C557 236 571 250 571 268V313C571 331 557 345 540 345H488C471 345 457 331 457 313V268C457 250 471 236 488 236Z"
+       stroke-width="2"
+       id="path53" />
+    <g
+       id="upper-node-label"
+       fill="#2d80f8">
+      <path
+         d="M490 266H538C544 266 548 270 548 275 548 280 544 284 538 284H490C485 284 481 280 481 275 481 270 485 266 490 266Z"
+         id="path54" />
+      <path
+         d="M490 297H538C544 297 548 301 548 306 548 311 544 315 538 315H490C485 315 481 311 481 306 481 301 485 297 490 297Z"
+         id="path55" />
+    </g>
+  </g>
+  <g
+     id="central-node">
+    <path
+       fill="url(#panel-fill)"
+       stroke="url(#panel-bevel)"
+       d="M463 410H564C592 410 614 432 614 461V546C614 576 592 598 564 598H463C434 598 411 576 411 547V462C411 433 434 410 463 410Z"
+       stroke-width="2"
+       id="path56" />
+    <path
+       fill="url(#panel-face)"
+       stroke="#f6faff"
+       d="M463 413H564C590 413 611 434 611 461V546C611 573 590 595 564 595H463C436 595 414 573 414 546V462C414 435 436 413 463 413Z"
+       stroke-width="1"
+       id="path57" />
+    <g
+       id="central-node-label"
+       fill="#2d80f8">
+      <path
+         d="M462 461H563C569 461 573 466 573 472 573 478 569 483 563 483H462C456 483 452 478 452 472 452 466 456 461 462 461Z"
+         id="path58" />
+      <path
+         d="M462 498H563C569 498 573 502 573 508 573 514 569 519 563 519H462C456 519 452 514 452 508 452 502 456 498 462 498Z"
+         id="path59" />
+      <path
+         d="M462 533H518C524 533 528 538 528 543 528 549 524 553 518 553H462C456 553 452 549 452 543 452 538 456 533 462 533Z"
+         id="path60" />
+    </g>
+  </g>
+  <g
+     id="lower-left-node">
+    <path
+       fill="url(#panel-fill)"
+       stroke="url(#panel-bevel)"
+       d="M305 604H354C372 604 387 618 387 636V679C387 697 372 712 354 712H305C287 712 273 697 273 680V636C273 618 287 604 305 604Z"
+       stroke-width="2"
+       id="path61" />
+    <g
+       id="lower-left-node-label"
+       fill="#2d80f8">
+      <path
+         d="M308 635H354C359 635 363 639 363 644 363 649 359 653 354 653H308C303 653 299 649 299 644 299 639 303 635 308 635Z"
+         id="path62" />
+      <path
+         d="M308 665H354C359 665 363 669 363 674 363 679 359 682 354 682H308C303 682 299 679 299 674 299 669 303 665 308 665Z"
+         id="path63" />
+    </g>
+  </g>
+  <g
+     id="lower-right-node">
+    <path
+       fill="url(#panel-fill)"
+       stroke="url(#panel-bevel)"
+       d="M672 604H721C738 604 751 618 751 636V680C751 697 738 712 721 712H672C654 712 639 697 639 680V636C639 618 654 604 672 604Z"
+       stroke-width="2"
+       id="path64" />
+    <g
+       id="lower-right-node-label"
+       fill="#2d80f8">
+      <path
+         d="M672 635H718C723 635 727 639 727 644 727 649 723 653 718 653H672C667 653 663 649 663 644 663 639 667 635 672 635Z"
+         id="path65" />
+      <path
+         d="M672 665H718C723 665 727 669 727 674 727 679 723 682 718 682H672C667 682 663 679 663 674 663 669 667 665 672 665Z"
+         id="path66" />
+    </g>
+  </g></svg>
+  <text x="62" y="33" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#1f2328">ktjs-oop-react</text>
+  <text x="62" y="53" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="11.5" fill="#59636e">oop-react 的 Kotlin 版。</text>
+</svg>
