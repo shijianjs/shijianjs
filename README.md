@@ -6,6 +6,7 @@
 
 Rust extensions for DuckDB, Kotlin/JS wrappers for npm packages, a few SiYuan plugins.
 
+[![shijianjs.github.io](https://img.shields.io/badge/shijianjs.github.io-14459b?logo=googlechrome&logoColor=white)](https://shijianjs.github.io/)
 [![Rust](https://img.shields.io/badge/Rust-000?logo=rust&logoColor=white)](https://github.com/shijianjs?tab=repositories&q=duckfn)
 [![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)](https://github.com/shijianjs?tab=repositories&q=ktjs)
 [![DuckDB](https://img.shields.io/badge/DuckDB-FFF100?logo=duckdb&logoColor=black)](https://github.com/shijianjs?tab=repositories&q=duckfn)
