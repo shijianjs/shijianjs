@@ -145,6 +145,8 @@ PROJECTS = {
                                  "../maven-central-publishing/.idea/icon.svg"),
     "dev-agent-skills": ("Agent Skills, installed via npx.", "自用的 Agent Skills。", None),
     "userscripts": ("Tampermonkey scripts and styles.", "油猴脚本和 Stylus 样式。", None),
+    "localai-cn-sources": ("Make LocalAI work in China.", "让 LocalAI 在国内可用。",
+                           "../localai-cn-sources/.idea/icon.svg"),
 }
 
 SECTIONS = [
@@ -165,7 +167,8 @@ SECTIONS = [
         "siyuan-plugin-markmap-view", "siyuan-plugin-iconify-emoji"]),
     ("Apps and tools", "应用与工具", [
         "oop-react", "antdv-next-wc", "keepass-github-secrets",
-        "maven-central-publishing", "dev-agent-skills", "userscripts"]),
+        "maven-central-publishing", "dev-agent-skills", "userscripts",
+        "localai-cn-sources"]),
 ]
 
 THEMES = {
