@@ -23,6 +23,40 @@ Usage (from the repository root):
 import base64
 import os
 import re
+import subprocess
+
+# Repositories that must never appear in the profile navigation, even if a later
+# sync adds them back to PROJECTS/SECTIONS. Keep in sync with `BLACKLIST` in
+# shijianjs.github.io/scripts/sync-projects.mjs.
+# All forks of this account are excluded too: queried live via `gh` below, with
+# the current forks listed here as an offline fallback.
+BLACKLIST = {
+    "bertie",                  # early Erlang/OTP experiment
+    "katacoda-scenarios",      # legacy Katacoda scenarios
+    "duckdb-community-extensions",
+    "kotlin-wrappers",
+    "public-image-mirror",
+    "quack-rs",
+    "siyuan-note-bazaar",
+}
+
+
+def excluded_projects():
+    """Blacklist plus every fork of the account (via gh when available)."""
+    excluded = set(BLACKLIST)
+    try:
+        out = subprocess.check_output(
+            ["gh", "repo", "list", "shijianjs", "--limit", "200",
+             "--json", "name,isFork", "--jq", ".[] | select(.isFork) | .name"],
+            text=True, stderr=subprocess.DEVNULL,
+        )
+        excluded.update(out.split())
+    except (OSError, subprocess.CalledProcessError):
+        pass
+    return excluded
+
+
+EXCLUDED = excluded_projects()
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CARDS = os.path.join(ROOT, "assets", "cards")
@@ -149,8 +183,6 @@ PROJECTS = {
                            "../localai-cn-sources/.idea/icon.svg"),
     "localai-unlimited-svg": ("Unlimited-SVG workbench for LocalAI.", "LocalAI 的 Unlimited-SVG 工作台。",
                               "../localai-unlimited-svg/docs/static/img/logo.svg"),
-    "bertie": ("Early Erlang/OTP experiment.", "早年的 Erlang/OTP 练习。", None),
-    "katacoda-scenarios": ("Legacy Katacoda scenarios.", "早年的 Katacoda 场景。", None),
 }
 
 SECTIONS = [
@@ -172,7 +204,7 @@ SECTIONS = [
     ("Apps and tools", "应用与工具", [
         "oop-react", "antdv-next-wc", "keepass-github-secrets",
         "maven-central-publishing", "dev-agent-skills", "userscripts",
-        "localai-cn-sources", "localai-unlimited-svg", "bertie", "katacoda-scenarios"]),
+        "localai-cn-sources", "localai-unlimited-svg"]),
 ]
 
 THEMES = {
@@ -263,18 +295,21 @@ def esc(text):
 def write_cards():
     for lang in ("en", "zh"):
         os.makedirs(os.path.join(CARDS, lang), exist_ok=True)
-    for name, (en, zh, logo) in PROJECTS.items():
+    active = {name: value for name, value in PROJECTS.items() if name not in EXCLUDED}
+    for name, (en, zh, logo) in active.items():
         for lang, desc in (("en", en), ("zh", zh)):
             for theme in ("light", "dark"):
                 path = os.path.join(CARDS, lang, "%s-%s.svg" % (name, theme))
                 with open(path, "w", encoding="utf-8", newline="\n") as fh:
                     fh.write(card_svg(name, desc, logo, theme))
-    print("wrote %d card files" % (len(PROJECTS) * 4))
+    print("wrote %d card files" % (len(active) * 4))
 
 
 def cards_html(projects, lang):
     cards = []
     for name in projects:
+        if name in EXCLUDED:
+            continue
         cards.append(
             '<a href="https://github.com/shijianjs/{0}"><picture>'
             '<source media="(prefers-color-scheme: dark)" srcset="assets/cards/{1}/{0}-dark.svg">'
@@ -316,6 +351,9 @@ def write_readme(path, tagline, hint, lang):
 
 
 if __name__ == "__main__":
+    stale = sorted(EXCLUDED & set(PROJECTS))
+    if stale:
+        print("blacklisted (skipped):", ", ".join(stale))
     write_cards()
     write_readme(os.path.join(ROOT, "README.md"),
                  "Rust extensions for DuckDB, Kotlin/JS wrappers for npm packages, a few SiYuan plugins.",
