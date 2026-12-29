@@ -147,6 +147,10 @@ PROJECTS = {
     "userscripts": ("Tampermonkey scripts and styles.", "油猴脚本和 Stylus 样式。", None),
     "localai-cn-sources": ("Make LocalAI work in China.", "让 LocalAI 在国内可用。",
                            "../localai-cn-sources/.idea/icon.svg"),
+    "localai-unlimited-svg": ("Unlimited-SVG workbench for LocalAI.", "LocalAI 的 Unlimited-SVG 工作台。",
+                              "../localai-unlimited-svg/docs/static/img/logo.svg"),
+    "bertie": ("Early Erlang/OTP experiment.", "早年的 Erlang/OTP 练习。", None),
+    "katacoda-scenarios": ("Legacy Katacoda scenarios.", "早年的 Katacoda 场景。", None),
 }
 
 SECTIONS = [
@@ -168,7 +172,7 @@ SECTIONS = [
     ("Apps and tools", "应用与工具", [
         "oop-react", "antdv-next-wc", "keepass-github-secrets",
         "maven-central-publishing", "dev-agent-skills", "userscripts",
-        "localai-cn-sources"]),
+        "localai-cn-sources", "localai-unlimited-svg", "bertie", "katacoda-scenarios"]),
 ]
 
 THEMES = {
