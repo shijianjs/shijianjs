@@ -201,10 +201,12 @@ SECTIONS = [
         "kmp-duckdb", "kmp-hutool", "kmp-reflect"]),
     ("SiYuan plugins", "思源笔记插件", [
         "siyuan-plugin-markmap-view", "siyuan-plugin-iconify-emoji"]),
-    ("Apps and tools", "应用与工具", [
-        "oop-react", "antdv-next-wc", "keepass-github-secrets",
-        "maven-central-publishing", "dev-agent-skills", "userscripts",
+    ("LocalAI", "LocalAI", [
         "localai-cn-sources", "localai-unlimited-svg"]),
+    ("Frontend", "前端", [
+        "oop-react", "antdv-next-wc", "userscripts"]),
+    ("Apps and tools", "应用与工具", [
+        "keepass-github-secrets", "maven-central-publishing", "dev-agent-skills"]),
 ]
 
 THEMES = {
